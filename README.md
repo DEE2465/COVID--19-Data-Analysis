@@ -1,11 +1,29 @@
-# COVID19 Data Analysis Using Python
+# 📊 COVID-19 Data Analysis Using Python  
 
-### Coursera Project
+This project analyzes the global impact of the COVID-19 pandemic using Python. It explores trends in confirmed cases, recoveries, and fatalities across countries, and studies correlations with the World Happiness Index.  
 
-The course materials belong entirely to Coursera. Also, the COVID19 dataset, published by John Hopkins University. The answers are the only things that show my trials.
+---
 
-Course Objectives:
-===================
-Merge the two datasets to see if there is any relationship between the spread of the the virus in a country and how happy people are, living in that country.
+## Dataset  
+- Date-wise confirmed, recovered, and death cases  
+- Country/Region-wise distribution  
+- Worldwide happiness index data  
 
-Great thanks to the course instructor: Ahmad Varasteh
+_Source: Johns Hopkins University CSSE & curated datasets_  
+
+---
+
+## Tech Stack  
+- Python (3.x)  
+- Pandas, NumPy  
+- Matplotlib, Seaborn, Plotly  
+- Jupyter Notebook  
+
+---
+
+## Setup  
+```bash
+git clone https://github.com/MarwaEshra/COVID19-Data-Analysis-Using-Python.git
+cd COVID19-Data-Analysis-Using-Python
+pip install -r requirements.txt
+jupyter notebook COVID19_Analysis.ipynb
